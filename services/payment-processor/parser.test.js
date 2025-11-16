@@ -1,6 +1,6 @@
 // parseTransactionInstructions.test.js
 
-const { parseTransactionInstructions, SyntaxError } = require('./parser');
+const { parseTransactionInstructions, SyntaxError } = require('./parse-instruction');
 
 // Mock accounts data for testing purposes
 const mockAccounts = [
